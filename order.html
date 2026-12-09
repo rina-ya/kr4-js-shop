@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Учебная заявка — Листва</title><meta name="description" content="Выберите растение и проверьте заполнение учебной заявки. Данные не отправляются на сервер."><link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><script src="js/main.js" defer></script>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Учебная заявка — Листва</title><meta name="description" content="Выберите растение и проверьте заполнение учебной заявки. Данные не отправляются на сервер."><link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/shop.css"><script type="module" src="js/main.js"></script>
 </head>
 <body id="top"><a class="skip-link" href="#main">Перейти к содержимому</a>
 <div class="announcement">Немного природы. Каждый день. <span>Учебная коллекция растений</span>
@@ -17,10 +17,11 @@
 </li>
 <li><a class="site-nav__link" href="contacts.html">Контакты</a>
 </li>
+<li><a class="site-nav__link site-nav__link--active" href="order.html" aria-current="page">Заявка</a></li>
 </ul>
 </nav>
 <details class="site-menu">
-<summary><span>Меню</span><span class="site-menu__icon" aria-hidden="true">☰</span>
+<summary aria-label="Меню"><span>Меню</span><span class="site-menu__icon" aria-hidden="true">☰</span>
 </summary>
 <nav class="site-nav site-nav--mobile" aria-label="Мобильная навигация">
 <ul class="site-nav__list">
@@ -32,71 +33,119 @@
 </li>
 <li><a class="site-nav__link" href="contacts.html">Контакты</a>
 </li>
-<li><a class="site-nav__link" href="order.html">Оставить заявку ↗</a>
+<li><a class="site-nav__link site-nav__link--active" href="order.html" aria-current="page">Оставить заявку ↗</a>
 </li>
 </ul>
 </nav>
-</details><a class="button button--small button--outline" href="order.html" aria-current="page">Оставить заявку <span aria-hidden="true">↗</span></a>
+</details>
+<a class="shop-cart-link" href="cart.html" data-cart-link><span>Корзина</span><span class="shop-cart-link__count" data-cart-count aria-hidden="true">0</span></a>
 </div>
 </header>
 <main id="main" tabindex="-1">
-<div class="container section section--top">
-<nav aria-label="Хлебные крошки" class="breadcrumbs">
-<ol class="breadcrumbs__list">
-<li class=""><a href="index.html">Главная</a>
-</li>
-<li class="" aria-current="page">Заявка</li>
-</ol>
-</nav>
-<div class="section-heading">
-<div><p class="eyebrow">Ещё один шаг</p><h1 class="page-title">Зелёное знакомство<br>начинается <em>здесь.</em></h1>
-</div>
-</div>
-<div class="order-layout">
-<section aria-labelledby="request-title">
-<dialog open class="request-panel" aria-labelledby="request-title"><h2 id="request-title">Ваша заявка</h2><p class="muted">Заполните форму, чтобы проверить учебный сценарий. Данные останутся в браузере.</p>
-<form method="dialog" class="order-form">
-<div class="order-form__field"><label class="order-form__label" for="customer-name">Имя и фамилия *</label><input class="order-form__input" id="customer-name" name="name" autocomplete="name" required minlength="2" maxlength="100" placeholder="Как к вам обращаться">
-</div>
-<div class="order-form__field"><label class="order-form__label" for="customer-email">Электронная почта *</label><input class="order-form__input" id="customer-email" name="email" type="email" autocomplete="email" required maxlength="150" placeholder="name@example.com">
-</div>
-<div class="order-form__field"><label class="order-form__label" for="customer-phone">Телефон *</label><input class="order-form__input" id="customer-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required pattern="[+]?[0-9][0-9 \(\)\.\-]{6,24}" title="От 7 до 25 символов: цифры, пробелы, +, скобки или дефис" placeholder="+7 (900) 123-45-67" aria-describedby="phone-hint"><small id="phone-hint" class="order-form__hint">Введите номер с кодом страны.</small>
-</div>
-<div class="order-form__field"><label class="order-form__label" for="selected-product">Выбранное растение *</label><select class="order-form__input" id="selected-product" name="product" required><option value="">Выберите из каталога</option><option value="monstera">Монстера делициоза — 3 490 ₽</option><option value="ficus">Фикус эластика — 2 890 ₽</option><option value="zamioculcas">Замиокулькас — 2 490 ₽</option><option value="sansevieria">Сансевиерия — 1 990 ₽</option><option value="palm">Хамедорея — 2 290 ₽</option><option value="pothos">Эпипремнум золотистый — 1 490 ₽</option></select>
-</div>
-<div class="order-form__field"><label class="order-form__label" for="customer-comment">Комментарий</label><textarea class="order-form__input" id="customer-comment" name="comment" rows="4" maxlength="1000" placeholder="Например: подбираю растение для рабочего стола"></textarea>
-</div>
-<div class="order-form__field order-form__field--full">
-<div class="order-form__consent"><input class="" type="checkbox" id="consent" name="consent" value="yes" required><label class="" for="consent">Я ознакомился с учебным назначением формы и согласен на обработку введённых данных в пределах этой страницы. *</label>
-</div>
-</div>
-<div class="order-form__field order-form__field--full">
-<details class="privacy">
-<summary>Как используются данные</summary><p>Форма работает только в вашем браузере. Данные не передаются на сервер, не сохраняются в хранилище сайта и не попадают в адресную строку. После обновления страницы их нужно заполнить заново. Не вводите реальные персональные данные для проверки.</p>
-</details>
-</div>
-<div class="order-form__actions"><button class="button" type="submit">Проверить заявку <span aria-hidden="true">↗</span></button><span class="order-form__hint">* — обязательные поля</span>
-</div>
-</form>
-</dialog>
-<section class="order-result" id="request-preview" role="status" aria-labelledby="result-title"><span class="order-result__icon" aria-hidden="true">✓</span><h2 id="result-title">Форма прошла проверку</h2><p>Все обязательные поля заполнены. Это учебная заявка: данные не отправлены, заказ не создан.</p><a href="order.html" class="button">Заполнить ещё раз ↗</a>
-</section>
-</section>
-<aside class="order-aside"><p class="eyebrow">Без спешки</p><h2>Сначала —<br>правильный выбор.</h2>
-<ol class="steps">
-<li>Сравните размеры и требования к уходу.</li>
-<li>Выберите растение из списка в форме.</li>
-<li>Заполните обязательные поля и проверьте заявку.</li>
-</ol><a class="text-link" href="compare.html">К сравнению растений →</a><p class="order-aside__note">Это учебный магазин. Платёжные данные не запрашиваются.</p>
-</aside>
-</div>
-</div>
+  <div class="container section section--top">
+    <nav aria-label="Хлебные крошки" class="breadcrumbs">
+      <ol class="breadcrumbs__list">
+        <li><a href="index.html">Главная</a></li>
+        <li aria-current="page">Заявка</li>
+      </ol>
+    </nav>
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Ещё один шаг</p>
+        <h1 class="page-title">Зелёное знакомство<br>начинается <em>здесь.</em></h1>
+      </div>
+    </div>
+    <div class="order-layout">
+      <section aria-labelledby="request-title">
+        <dialog open class="request-panel" aria-labelledby="request-title">
+          <h2 id="request-title">Ваша заявка</h2>
+          <p class="muted">Учебная форма. Используйте демонстрационные контактные данные.</p>
+          <form method="dialog" class="order-form" data-order-form>
+            <div class="order-form__field">
+              <label class="order-form__label" for="customer-name">Имя и фамилия *</label>
+              <input class="order-form__input" id="customer-name" name="name" autocomplete="name"
+                     required minlength="2" maxlength="100" placeholder="Как к вам обращаться"
+                     aria-describedby="name-error" data-validate>
+              <p class="shop-field-error" data-error-for="name" id="name-error"></p>
+            </div>
+            <div class="order-form__field">
+              <label class="order-form__label" for="customer-email">Электронная почта *</label>
+              <input class="order-form__input" id="customer-email" name="email" type="email"
+                     autocomplete="email" required maxlength="150" placeholder="name@example.com"
+                     aria-describedby="email-error" data-validate>
+              <p class="shop-field-error" data-error-for="email" id="email-error"></p>
+            </div>
+            <div class="order-form__field">
+              <label class="order-form__label" for="customer-phone">Телефон *</label>
+              <input class="order-form__input" id="customer-phone" name="phone" type="tel"
+                     autocomplete="tel" inputmode="tel" required maxlength="32"
+                     placeholder="+7 (900) 123-45-67" aria-describedby="phone-hint phone-error"
+                     data-validate>
+              <small id="phone-hint" class="order-form__hint">От 10 до 15 цифр с учётом кода страны.</small>
+              <p class="shop-field-error" data-error-for="phone" id="phone-error"></p>
+            </div>
+            <div class="order-form__field" data-single-product>
+              <label class="order-form__label" for="selected-product">Растение или набор</label>
+              <select class="order-form__input" id="selected-product" name="product">
+                <option value="">Нужна помощь с выбором</option>
+              </select>
+            </div>
+            <div class="order-form__field">
+              <label class="order-form__label" for="customer-comment">Комментарий</label>
+              <textarea class="order-form__input" id="customer-comment" name="comment" rows="4"
+                        maxlength="1000" placeholder="Расскажите, для какого места ищете растение"
+                        aria-describedby="comment-error" data-validate></textarea>
+              <p class="shop-field-error" data-error-for="comment" id="comment-error"></p>
+            </div>
+            <div class="order-form__field order-form__field--full">
+              <div class="order-form__consent">
+                <input type="checkbox" id="consent" name="consent" required
+                       aria-describedby="consent-error" data-validate>
+                <label for="consent">Я ознакомился с учебным назначением формы. *</label>
+              </div>
+              <p class="shop-field-error" data-error-for="consent" id="consent-error"></p>
+            </div>
+            <div class="order-form__field order-form__field--full">
+              <details class="privacy">
+                <summary>Как используются данные</summary>
+                <p>Имя, почта, телефон и комментарий обрабатываются в браузере в момент проверки формы. В хранилище сайта сохраняется только содержимое корзины и промокод.</p>
+              </details>
+            </div>
+            <div class="order-form__actions">
+              <button class="button" type="submit">Подготовить заявку <span aria-hidden="true">↗</span></button>
+              <span class="order-form__hint">* — обязательные поля</span>
+            </div>
+            <p class="order-form__field--full shop-field-error" data-order-feedback role="status"></p>
+          </form>
+        </dialog>
+        <noscript><p class="muted">Включите JavaScript, чтобы подготовить заявку и увидеть результат проверки.</p></noscript>
+        <section class="shop-order-success" data-order-success hidden tabindex="-1"
+                 aria-labelledby="order-success-title">
+          <h2 id="order-success-title">Заявка готова</h2>
+          <p data-order-message role="status"></p>
+        </section>
+      </section>
+      <aside class="order-aside shop-checkout" data-order-summary aria-labelledby="order-summary-title">
+        <p class="eyebrow">Детали заявки</p>
+        <h2 id="order-summary-title">Ваш выбор</h2>
+        <ul class="steps shop-order-lines" data-order-lines hidden></ul>
+        <dl class="shop-totals" data-order-totals hidden>
+          <div><dt>Товары</dt><dd data-subtotal>0 ₽</dd></div>
+          <div data-discount-row hidden><dt>Скидка</dt><dd data-discount>0 ₽</dd></div>
+          <div class="shop-totals__final"><dt>Итого</dt><dd data-total>0 ₽</dd></div>
+        </dl>
+        <p class="muted" data-order-empty>Выберите товар в форме или оставьте заявку на подбор.</p>
+        <a class="text-link" href="cart.html">Открыть корзину ↗</a>
+        <p class="order-aside__note">Это учебный сценарий. Оплаты и доставки нет.</p>
+      </aside>
+    </div>
+  </div>
 </main>
 <footer class="site-footer" id="contacts">
 <div class="container site-footer__grid">
 <div><a class="brand brand--light" href="index.html"><span class="brand__mark" aria-hidden="true">✳</span> листва<span class="brand__dot">.</span></a><p>Растения, с которыми<br>дома становится уютнее.</p>
 </div>
-<nav aria-label="Навигация в подвале"><a href="catalog.html">Все растения</a><a href="compare.html">Сравнение</a><a href="care.html">Уход и ответы</a><a href="contacts.html">Контакты</a>
+<nav aria-label="Навигация в подвале"><a href="catalog.html">Все растения</a><a href="cart.html">Корзина</a><a href="compare.html">Сравнение</a><a href="care.html">Уход и ответы</a><a href="contacts.html">Контакты</a>
 </nav>
 <div><p class="site-footer__title">Начните с одного листа</p><a class="button button--light" href="order.html">Подобрать растение ↗</a><a href="index.html#advantages">Почему Листва</a>
 </div>
@@ -109,9 +158,10 @@
 </form><p class="eyebrow">Всё начинается с выбора</p><h2 id="delivery-title">Как получить растение</h2>
 <ol class="steps">
 <li>Посмотрите каталог и сравните условия ухода.</li>
-<li>Откройте форму и выберите растение.</li>
+<li>Добавьте растения в корзину или выберите одно в форме.</li>
 <li>Проверьте заполнение учебной заявки.</li>
 </ol><p>Это демонстрация интерфейса. Доставки, оплаты и отправки заявки нет.</p><a class="button" href="order.html">Перейти к заявке ↗</a>
 </dialog>
+<p class="shop-notice" data-shop-notice role="status" aria-atomic="true"></p>
 </body>
 </html>

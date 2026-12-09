@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Растения для вашего дома — Листва</title><meta name="description" content="Листва: учебный магазин комнатных растений. Каталог, рекомендации по уходу и форма заявки."><link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><script src="js/main.js" defer></script>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Растения для вашего дома — Листва</title><meta name="description" content="Листва: учебный магазин комнатных растений. Каталог, рекомендации по уходу и форма заявки."><link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/shop.css"><script type="module" src="js/main.js"></script>
 </head>
 <body id="top"><a class="skip-link" href="#main">Перейти к содержимому</a>
 <div class="announcement">Немного природы. Каждый день. <span>Учебная коллекция растений</span>
@@ -17,10 +17,11 @@
 </li>
 <li><a class="site-nav__link" href="contacts.html">Контакты</a>
 </li>
+<li><a class="site-nav__link" href="order.html">Заявка</a></li>
 </ul>
 </nav>
 <details class="site-menu">
-<summary><span>Меню</span><span class="site-menu__icon" aria-hidden="true">☰</span>
+<summary aria-label="Меню"><span>Меню</span><span class="site-menu__icon" aria-hidden="true">☰</span>
 </summary>
 <nav class="site-nav site-nav--mobile" aria-label="Мобильная навигация">
 <ul class="site-nav__list">
@@ -36,7 +37,8 @@
 </li>
 </ul>
 </nav>
-</details><a class="button button--small button--outline" href="order.html">Оставить заявку <span aria-hidden="true">↗</span></a>
+</details>
+<a class="shop-cart-link" href="cart.html" data-cart-link><span>Корзина</span><span class="shop-cart-link__count" data-cart-count aria-hidden="true">0</span></a>
 </div>
 </header>
 <main id="main" tabindex="-1">
@@ -73,32 +75,8 @@
 <div><p class="eyebrow">Маленький шаг к зелёному дому</p><h2>Начните знакомство</h2>
 </div><a class="text-link" href="catalog.html">Весь каталог <span aria-hidden="true">↗</span></a>
 </div>
-<div class="product-grid">
-<article class="product-card product-card--special"><a class="product-card__image-link" href="product.html">
-<picture class="plant-picture"><source type="image/avif" srcset="images/monstera-360.avif 360w, images/monstera-640.avif 640w, images/monstera-750.avif 750w" sizes="(min-width: 1280px) 393px, (min-width: 1024px) 30vw, (min-width: 640px) calc((100vw - 72px) / 2), calc(100vw - 32px)"><img class="plant-photo" src="images/monstera-640.webp" alt="Монстера делициоза" width="750" height="1000" loading="lazy" data-plant-photo="monstera" decoding="async" srcset="images/monstera-360.webp 360w, images/monstera-640.webp 640w, images/monstera-750.webp 750w" sizes="(min-width: 1280px) 393px, (min-width: 1024px) 30vw, (min-width: 640px) calc((100vw - 72px) / 2), calc(100vw - 32px)">
-</picture><span class="product-card__badge">Выбор Листвы</span></a>
-<div class="product-card__body"><p class="product-card__category">Крупные растения</p><h3 class="product-card__title"><a href="product.html">Монстера делициоза</a></h3><p class="product-card__description">Крупные резные листья и выразительный силуэт. Зелёный акцент для светлого уголка гостиной.</p><p class="product-card__meta">60–80 см <span aria-hidden="true">·</span> Умеренный уход</p>
-<div class="product-card__bottom"><p class="product-card__price">3 490 ₽ <del>3 990 ₽</del></p><a class="product-card__more" href="product.html" aria-label="Подробнее: Монстера делициоза">Подробнее ↗</a>
-</div>
-</div>
-</article>
-<article class="product-card"><a class="product-card__image-link" href="product-ficus.html">
-<picture class="plant-picture"><source type="image/avif" srcset="images/ficus-360.avif 360w, images/ficus-640.avif 640w, images/ficus-736.avif 736w" sizes="(min-width: 1280px) 393px, (min-width: 1024px) 30vw, (min-width: 640px) calc((100vw - 72px) / 2), calc(100vw - 32px)"><img class="plant-photo" src="images/ficus-640.webp" alt="Фикус эластика" width="736" height="1308" loading="lazy" data-plant-photo="ficus" decoding="async" srcset="images/ficus-360.webp 360w, images/ficus-640.webp 640w, images/ficus-736.webp 736w" sizes="(min-width: 1280px) 393px, (min-width: 1024px) 30vw, (min-width: 640px) calc((100vw - 72px) / 2), calc(100vw - 32px)">
-</picture><span class="product-card__badge">Новый лист</span></a>
-<div class="product-card__body"><p class="product-card__category">Крупные растения</p><h3 class="product-card__title"><a href="product-ficus.html">Фикус эластика</a></h3><p class="product-card__description">Плотные глянцевые листья глубокого зелёного цвета. Для спокойного, собранного интерьера.</p><p class="product-card__meta">50–70 см <span aria-hidden="true">·</span> Умеренный уход</p>
-<div class="product-card__bottom"><p class="product-card__price">2 890 ₽ </p><a class="product-card__more" href="product-ficus.html" aria-label="Подробнее: Фикус эластика">Подробнее ↗</a>
-</div>
-</div>
-</article>
-<article class="product-card"><a class="product-card__image-link" href="product-zamioculcas.html">
-<picture class="plant-picture"><source type="image/avif" srcset="images/zamioculcas-360.avif 360w, images/zamioculcas-640.avif 640w, images/zamioculcas-736.avif 736w" sizes="(min-width: 1280px) 393px, (min-width: 1024px) 30vw, (min-width: 640px) calc((100vw - 72px) / 2), calc(100vw - 32px)"><img class="plant-photo" src="images/zamioculcas-640.webp" alt="Замиокулькас" width="736" height="1308" loading="lazy" data-plant-photo="zamioculcas" decoding="async" srcset="images/zamioculcas-360.webp 360w, images/zamioculcas-640.webp 640w, images/zamioculcas-736.webp 736w" sizes="(min-width: 1280px) 393px, (min-width: 1024px) 30vw, (min-width: 640px) calc((100vw - 72px) / 2), calc(100vw - 32px)">
-</picture><span class="product-card__badge">Для начинающих</span></a>
-<div class="product-card__body"><p class="product-card__category">Простые в уходе</p><h3 class="product-card__title"><a href="product-zamioculcas.html">Замиокулькас</a></h3><p class="product-card__description">Графичные ветви и плотные листья. Хороший первый шаг в домашнее озеленение.</p><p class="product-card__meta">40–55 см <span aria-hidden="true">·</span> Простой уход</p>
-<div class="product-card__bottom"><p class="product-card__price">2 490 ₽ </p><a class="product-card__more" href="product-zamioculcas.html" aria-label="Подробнее: Замиокулькас">Подробнее ↗</a>
-</div>
-</div>
-</article>
-</div>
+<div class="product-grid" data-featured></div>
+<noscript><p class="muted">Включите JavaScript для просмотра подборки.</p></noscript>
 </section>
 <section class="care-promo container">
 <div class="care-promo__symbol" aria-hidden="true">✳</div>
@@ -129,7 +107,7 @@
 <div class="container site-footer__grid">
 <div><a class="brand brand--light" href="index.html"><span class="brand__mark" aria-hidden="true">✳</span> листва<span class="brand__dot">.</span></a><p>Растения, с которыми<br>дома становится уютнее.</p>
 </div>
-<nav aria-label="Навигация в подвале"><a href="catalog.html">Все растения</a><a href="compare.html">Сравнение</a><a href="care.html">Уход и ответы</a><a href="contacts.html">Контакты</a>
+<nav aria-label="Навигация в подвале"><a href="catalog.html">Все растения</a><a href="cart.html">Корзина</a><a href="compare.html">Сравнение</a><a href="care.html">Уход и ответы</a><a href="contacts.html">Контакты</a>
 </nav>
 <div><p class="site-footer__title">Начните с одного листа</p><a class="button button--light" href="order.html">Подобрать растение ↗</a><a href="index.html#advantages">Почему Листва</a>
 </div>
@@ -142,9 +120,10 @@
 </form><p class="eyebrow">Всё начинается с выбора</p><h2 id="delivery-title">Как получить растение</h2>
 <ol class="steps">
 <li>Посмотрите каталог и сравните условия ухода.</li>
-<li>Откройте форму и выберите растение.</li>
+<li>Добавьте растения в корзину или выберите одно в форме.</li>
 <li>Проверьте заполнение учебной заявки.</li>
 </ol><p>Это демонстрация интерфейса. Доставки, оплаты и отправки заявки нет.</p><a class="button" href="order.html">Перейти к заявке ↗</a>
 </dialog>
+<p class="shop-notice" data-shop-notice role="status" aria-atomic="true"></p>
 </body>
 </html>

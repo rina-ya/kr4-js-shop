@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Эпипремнум золотистый — Листва</title><meta name="description" content="Эпипремнум золотистый: описание, фотография, высота, горшок и характеристики в учебном каталоге Листва."><link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><script src="js/main.js" defer></script>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Эпипремнум золотистый — Листва</title><meta name="description" content="Эпипремнум золотистый: описание, фотография, высота, горшок и характеристики в учебном каталоге Листва."><link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/shop.css"><script type="module" src="js/main.js"></script>
 </head>
 <body id="top"><a class="skip-link" href="#main">Перейти к содержимому</a>
 <div class="announcement">Немного природы. Каждый день. <span>Учебная коллекция растений</span>
@@ -17,10 +17,11 @@
 </li>
 <li><a class="site-nav__link" href="contacts.html">Контакты</a>
 </li>
+<li><a class="site-nav__link" href="order.html">Заявка</a></li>
 </ul>
 </nav>
 <details class="site-menu">
-<summary><span>Меню</span><span class="site-menu__icon" aria-hidden="true">☰</span>
+<summary aria-label="Меню"><span>Меню</span><span class="site-menu__icon" aria-hidden="true">☰</span>
 </summary>
 <nav class="site-nav site-nav--mobile" aria-label="Мобильная навигация">
 <ul class="site-nav__list">
@@ -36,7 +37,8 @@
 </li>
 </ul>
 </nav>
-</details><a class="button button--small button--outline" href="order.html">Оставить заявку <span aria-hidden="true">↗</span></a>
+</details>
+<a class="shop-cart-link" href="cart.html" data-cart-link><span>Корзина</span><span class="shop-cart-link__count" data-cart-count aria-hidden="true">0</span></a>
 </div>
 </header>
 <main id="main" tabindex="-1">
@@ -58,9 +60,9 @@
 <div class="product-detail__content"><p class="eyebrow">Epipremnum aureum</p><h1 class="page-title">Эпипремнум золотистый</h1><p class="product-detail__lead">Вьющиеся побеги и сердцевидные листья. Для полки, стеллажа или подвесного кашпо.</p>
 <div class="plant-facts"><span>↕ 20–35 см</span><span>◌ Горшок 12 см</span><span>✳ Простой уход</span>
 </div><p class="product-detail__price">1 490 ₽ </p><p class="muted">Демонстрационная цена. Декоративное кашпо не входит в комплект.</p>
-<div class="hero__actions"><a class="button" href="order.html">Выбрать в заявке ↗</a><button class="text-link" type="button" data-open-modal="delivery-dialog">Как заказать?</button>
+<div class="hero__actions"><button class="button" type="button" data-add-product="pothos">В корзину</button><button class="text-link" type="button" data-open-modal="delivery-dialog">Как заказать?</button>
 </div>
-<aside class="product-detail__note"><strong>Хорошо знать</strong><p>Выберите «Эпипремнум золотистый» в форме заявки. Это учебный сценарий без оплаты и отправки данных.</p>
+<aside class="product-detail__note"><strong>Хорошо знать</strong><p>Проверьте условия ухода и добавьте растение в корзину. Его можно выбрать в учебной заявке.</p>
 </aside><a class="text-link" href="#specifications">К характеристикам ↓</a>
 </div>
 </article>
@@ -132,7 +134,7 @@
 <div class="container site-footer__grid">
 <div><a class="brand brand--light" href="index.html"><span class="brand__mark" aria-hidden="true">✳</span> листва<span class="brand__dot">.</span></a><p>Растения, с которыми<br>дома становится уютнее.</p>
 </div>
-<nav aria-label="Навигация в подвале"><a href="catalog.html">Все растения</a><a href="compare.html">Сравнение</a><a href="care.html">Уход и ответы</a><a href="contacts.html">Контакты</a>
+<nav aria-label="Навигация в подвале"><a href="catalog.html">Все растения</a><a href="cart.html">Корзина</a><a href="compare.html">Сравнение</a><a href="care.html">Уход и ответы</a><a href="contacts.html">Контакты</a>
 </nav>
 <div><p class="site-footer__title">Начните с одного листа</p><a class="button button--light" href="order.html">Подобрать растение ↗</a><a href="index.html#advantages">Почему Листва</a>
 </div>
@@ -145,9 +147,10 @@
 </form><p class="eyebrow">Всё начинается с выбора</p><h2 id="delivery-title">Как получить растение</h2>
 <ol class="steps">
 <li>Посмотрите каталог и сравните условия ухода.</li>
-<li>Откройте форму и выберите растение.</li>
+<li>Добавьте растения в корзину или выберите одно в форме.</li>
 <li>Проверьте заполнение учебной заявки.</li>
 </ol><p>Это демонстрация интерфейса. Доставки, оплаты и отправки заявки нет.</p><a class="button" href="order.html">Перейти к заявке ↗</a>
 </dialog>
+<p class="shop-notice" data-shop-notice role="status" aria-atomic="true"></p>
 </body>
 </html>
